@@ -78,13 +78,13 @@ The exe is not code-signed, so Windows SmartScreen may warn about an unknown app
 
 ## Build from source
 
-Rust 1.75 or newer.
+Rust stable, edition 2021 (built with 1.100).
 
 ```
 cargo build --release
 ```
 
-The result is `target/release/nem.exe`. The Windows icon and version resource are built by `build.rs` from `assets/nem_icon.obj` and `assets/nem.rc`; `assets/Name.ico` is the icon file on its own.
+The result is `target/release/nem.exe`. To build the Windows exe from Linux, `cargo zigbuild --release --target x86_64-pc-windows-gnu` with cargo-zigbuild does the same job. The Windows icon and version resource are built by `build.rs` from `assets/nem_icon.obj` and `assets/nem.rc`; `assets/Name.ico` is the icon file on its own.
 
 The two crates under `vendor/` are patched copies of `iced_core` and `iced_tiny_skia`, wired in through `[patch.crates-io]` in `Cargo.toml`.
 
