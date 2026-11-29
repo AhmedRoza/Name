@@ -33,7 +33,7 @@ Eight steps down the side panel. Each one can be collapsed, and the preview upda
 2. **Your rules.** Find and replace, with a counter in the replacement (`حلقة {n}`), a one-click `S{n}` / `E{n}` pair, numbers spelled out in words, Arabic-Indic digits, and a regex mode for the whole panel.
 3. **The new name.** Ready templates for series, movies, photos, documents and lectures, a template field, a prefix and a suffix, and tags you click to add. If the folder looks like a series, Nim reads the title, the season and the episode count and offers a name shape.
 4. **Numbering and sorting.** Start value and step, `{index:3}` zero padding, and sorting by name, modified date, size, created date or the date the photo was taken. The date format is yours.
-5. **Letters and extension.** Case as it is, lowercase, uppercase, first letter, or first sentence. Convert digits between `٠١٢` and `012`. Change the extension.
+5. **Letters and extension.** Case as it is, lowercase, uppercase, first letter, or first sentence. Convert digits between Arabic-Indic and Western forms. Change the extension.
 6. **Move files into folders.** No move, series and season folders, season folders, by kind, or by extension. Folders are created inside each file's own folder, and undo removes the ones the run created and left empty.
 7. **Options.** Include subfolders, keep a subtitle file paired with its video's name and number, add a number when a name repeats, shorten names that are too long for Windows, dry-run, and work only on the extensions you list.
 8. **Your saved presets.** Save the whole panel under a name and load it next time.
