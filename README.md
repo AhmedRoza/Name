@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="Nim" width="420"></p>
 
-# نيم · Nim
+# Nim · نيم
 
 Rename a whole folder of files at once, without writing a formula.
 
