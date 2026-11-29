@@ -1,0 +1,5 @@
+/target
+/rel
+*.exe
+*.pdb
+nem-data/
