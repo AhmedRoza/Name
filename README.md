@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/logo.png" alt="Nim" width="420"></p>
+<p align="center"><img src="assets/logo.png" alt="Name" width="420"></p>
 
-# Nim · نيم
+# Name
 
 Rename a whole folder of files at once, without writing a formula.
 
-**Nim is a portable Windows app for batch renaming.** Point it at a folder, clean up the names, shape the new name with tokens, number and sort the files, and move them into folders, all from one window with a live preview of every old name and new name before anything changes. It is one `.exe`: no installer, no admin rights, nothing left behind. The interface is Arabic, right to left.
+**Name is a portable Windows app for batch renaming.** Point it at a folder, clean up the names, shape the new name with tokens, number and sort the files, and move them into folders, all from one window with a live preview of every old name and new name before anything changes. It is one `.exe`: no installer, no admin rights, nothing left behind. The interface is Arabic, right to left.
 
 <table>
 <tr>
@@ -29,9 +29,9 @@ Rename a whole folder of files at once, without writing a formula.
 
 Eight steps down the side panel. Each one can be collapsed, and the preview updates as you type.
 
-1. **Clean the names.** Build a list of words and fragments to remove, or pick from suggestions Nim spots in your files. One click removes video release noise (`1080p`, `WEB-DL`, `x264`...), symbols, or bracketed text. It also fixes broken Arabic letters, and turns dots and underscores into spaces.
+1. **Clean the names.** Build a list of words and fragments to remove, or pick from suggestions Name spots in your files. One click removes video release noise (`1080p`, `WEB-DL`, `x264`...), symbols, or bracketed text. It also fixes broken Arabic letters, and turns dots and underscores into spaces.
 2. **Your rules.** Find and replace, with a counter in the replacement (`حلقة {n}`), a one-click `S{n}` / `E{n}` pair, numbers spelled out in words, Arabic-Indic digits, and a regex mode for the whole panel.
-3. **The new name.** Ready templates for series, movies, photos, documents and lectures, a template field, a prefix and a suffix, and tags you click to add. If the folder looks like a series, Nim reads the title, the season and the episode count and offers a name shape.
+3. **The new name.** Ready templates for series, movies, photos, documents and lectures, a template field, a prefix and a suffix, and tags you click to add. If the folder looks like a series, Name reads the title, the season and the episode count and offers a name shape.
 4. **Numbering and sorting.** Start value and step, `{index:3}` zero padding, and sorting by name, modified date, size, created date or the date the photo was taken. The date format is yours.
 5. **Letters and extension.** Case as it is, lowercase, uppercase, first letter, or first sentence. Convert digits between Arabic-Indic and Western forms. Change the extension.
 6. **Move files into folders.** No move, series and season folders, season folders, by kind, or by extension. Folders are created inside each file's own folder, and undo removes the ones the run created and left empty.
@@ -88,9 +88,9 @@ The result is `target/release/nem.exe`. To build the Windows exe from Linux, `ca
 
 The two crates under `vendor/` are patched copies of `iced_core` and `iced_tiny_skia`, wired in through `[patch.crates-io]` in `Cargo.toml`.
 
-## Where Nim keeps its data
+## Where Name keeps its data
 
-Everything goes in `nem-data` beside the exe: `settings.json`, `undo.json`, `history.json` and the `changes-*.txt` logs. Delete the exe and that folder and nothing is left. If the exe sits in a folder it cannot write to, Nim says so instead of saving somewhere else.
+Everything goes in `nem-data` beside the exe: `settings.json`, `undo.json`, `history.json` and the `changes-*.txt` logs. Delete the exe and that folder and nothing is left. If the exe sits in a folder it cannot write to, Name says so instead of saving somewhere else.
 
 ## Notes
 

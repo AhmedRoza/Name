@@ -1533,7 +1533,7 @@ impl App {
                 txt(format!("إعداداتك وسجلك محفوظين جنب البرنامج في: {}", data_dir().to_string_lossy())).size(12).color(dim).into(),
             ],
         );
-        let about = self.card(l, "عن نيم", vec![txt("نيم 2.0 · تطبيق محمول لتغيير أسماء الملفات دفعة واحدة · شغّال من غير إنترنت").size(13).color(dim).into()]);
+        let about = self.card(l, "عن Name", vec![txt("Name 2.1 · تطبيق محمول لتغيير أسماء الملفات دفعة واحدة · شغّال من غير إنترنت").size(13).color(dim).into()]);
         let col = column![self.page_head(l, "الإعدادات"), general, look, files, names, data, about].spacing(14).max_width(760);
         container(scrollable(container(col).padding([0, 8]).center_x(Length::Fill))).height(Length::Fill).into()
     }
