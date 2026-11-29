@@ -30,7 +30,7 @@ Rename a whole folder of files at once, without writing a formula.
 Eight steps down the side panel. Each one can be collapsed, and the preview updates as you type.
 
 1. **Clean the names.** Build a list of words and fragments to remove, or pick from suggestions Name spots in your files. One click removes video release noise (`1080p`, `WEB-DL`, `x264`...), symbols, or bracketed text. It also fixes broken Arabic letters, and turns dots and underscores into spaces.
-2. **Your rules.** Find and replace, with a counter in the replacement (`حلقة {n}`), a one-click `S{n}` / `E{n}` pair, numbers spelled out in words, Arabic-Indic digits, and a regex mode for the whole panel.
+2. **Your rules.** Find and replace, with a counter in the replacement (`Episode {n}`), a one-click `S{n}` / `E{n}` pair, numbers spelled out in words, Arabic-Indic digits, and a regex mode for the whole panel.
 3. **The new name.** Ready templates for series, movies, photos, documents and lectures, a template field, a prefix and a suffix, and tags you click to add. If the folder looks like a series, Name reads the title, the season and the episode count and offers a name shape.
 4. **Numbering and sorting.** Start value and step, `{index:3}` zero padding, and sorting by name, modified date, size, created date or the date the photo was taken. The date format is yours.
 5. **Letters and extension.** Case as it is, lowercase, uppercase, first letter, or first sentence. Convert digits between Arabic-Indic and Western forms. Change the extension.
