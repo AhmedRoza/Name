@@ -72,7 +72,7 @@ The gear at the top opens a settings screen in sections.
 
 ## Download and run
 
-Download `Name.exe` from the latest release and double-click it. Windows 10/11, x64. Nothing to install.
+Download `Name.exe` (version 2.1.1) from the latest release and double-click it. Windows 10/11, x64. Nothing to install.
 
 The exe is not code-signed, so Windows SmartScreen may warn about an unknown app. Check the SHA-256 on the release page against the file you downloaded.
 
@@ -84,7 +84,7 @@ Rust stable, edition 2021 (built with 1.100).
 cargo build --release
 ```
 
-The result is `target/release/nem.exe`. To build the Windows exe from Linux, `cargo zigbuild --release --target x86_64-pc-windows-gnu` with cargo-zigbuild does the same job. The Windows icon and version resource are built by `build.rs` from `assets/nem_icon.obj` and `assets/nem.rc`; `assets/Name.ico` is the icon file on its own.
+The result is `target/release/nem.exe`. To build the Windows exe from Linux, `cargo zigbuild --release --target x86_64-pc-windows-gnu` with cargo-zigbuild does the same job. `assets/nem.rc` holds the icon and the version resource; it is compiled into `assets/nem_icon.obj` with `zig rc`, and `build.rs` links that object into the exe, so Windows shows the version in the file's properties. `assets/Name.ico` is the icon file on its own.
 
 The two crates under `vendor/` are patched copies of `iced_core` and `iced_tiny_skia`, wired in through `[patch.crates-io]` in `Cargo.toml`.
 
@@ -100,4 +100,4 @@ Everything goes in `nem-data` beside the exe: `settings.json`, `undo.json`, `his
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The two bundled fonts, NemSans Regular and Bold, are under the SIL Open Font License 1.1; the licence text is in [assets/fonts/OFL.txt](assets/fonts/OFL.txt).
